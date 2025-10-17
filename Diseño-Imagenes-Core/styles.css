@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.fila{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 0;
+}
+
+.fila-superior {
+    background-color:rgb(138, 195, 212);
+}
+
+.fila-media {
+    background-color: rgb(244, 187, 255);
+}
+
+.fila-inferior {
+    background-color: rgb(246, 247, 205);
+}
+
+.fila img{
+    width: 180px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(138, 195, 212);
+    transition: transform 0.3s ease;
+}
+
+.fila img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: rgb(128, 128, 128);
+    padding: 10px;
+}
+
+footer p{
+    margin: o;
+    font-weight: bold;
+}
